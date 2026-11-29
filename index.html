@@ -1206,7 +1206,7 @@ html.m .wa-lp-row img { flex: 0 0 82%; scroll-snap-align: center; }
       <h1>AUDACE Experience</h1>
       <p class="ev-promise">Entoure-toi des meilleurs et gagne.</p>
       <div class="ev-row"><div class="ev-cal"><small>Déc.</small><b>5</b></div><div><b>Samedi 5 décembre</b><span>En soirée</span></div></div>
-      <div class="ev-row"><div class="ev-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div><b>Paris</b><span>Lieu annoncé très bientôt</span></div></div>
+      <div class="ev-row"><div class="ev-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div><b>Station F</b><span>Paris 13e</span></div></div>
       <div class="ev-reg">
         <div class="ev-reg-h">Inscription</div>
         <div class="ev-reg-b">
@@ -1293,14 +1293,14 @@ html.m .wa-lp-row img { flex: 0 0 82%; scroll-snap-align: center; }
         <p>Composée à partir de tes réponses. Un jeu pour briser la glace, et pizza et gaufre avec sa boule de glace offertes.</p>
       </div>
       <div class="item">
-        <img class="item-t item-img" src="img/h3.jpg" alt="Des entrepreneurs qui discutent pendant le networking">
-        <h3>Le networking libre</h3>
-        <p>200 entrepreneurs dans la salle, les coachs et les créateurs au milieu de vous. Tu connais déjà ta table, c'est plus simple d'aller vers les autres.</p>
+        <img class="item-t item-img" src="img/x-intervenants.jpg" alt="Les intervenants AUDACE sur scène">
+        <h3>Les intervenants AUDACE</h3>
+        <p>Micka et les intervenants AUDACE montent sur scène devant toute la salle, avec des élèves qui racontent comment ils ont lancé leur business.</p>
       </div>
       <div class="item wide">
-        <img class="item-t item-img" src="img/e-stalingrad.jpg" alt="Une bande de potes AUDACE en selfie">
-        <h3>Crée ta squad</h3>
-        <p>Micka prend la parole. Puis tu crées ton groupe WhatsApp, 8 personnes maximum, avec ceux avec qui t'as le plus accroché pendant la soirée.</p>
+        <img class="item-t item-img" src="img/h3.jpg" alt="Des entrepreneurs qui discutent pendant le networking">
+        <h3>Le networking libre</h3>
+        <p>200 entrepreneurs dans la salle, les coachs et les créateurs au milieu de vous. Tu connais déjà ta table, c'est plus simple d'aller vers les autres. Et après la soirée, tout le monde se retrouve sur le Discord.</p>
       </div>
     </div>
   </section>
@@ -1311,7 +1311,7 @@ html.m .wa-lp-row img { flex: 0 0 82%; scroll-snap-align: center; }
         <div class="label" id="billet">Ton billet</div>
         <div class="price">50 €</div>
         <ul>
-          <li>Ton entrée, et -50 % pour tes proches</li>
+          <li>Ton entrée, et tes proches à 15 €</li>
           <li>Pizza, gaufre avec sa boule de glace et eau offertes</li>
           <li>Accès à toute la soirée</li>
         </ul>
@@ -1340,7 +1340,7 @@ html.m .wa-lp-row img { flex: 0 0 82%; scroll-snap-align: center; }
       </details>
       <details>
         <summary>Où et à quelle heure ?</summary>
-        <p>À Paris, le samedi 5 décembre en soirée. L'adresse exacte est envoyée par e-mail à tous les participants avant l'événement.</p>
+        <p>À Station F (Paris 13e), le samedi 5 décembre en soirée. L'horaire et les infos d'accès sont envoyés par e-mail à tous les participants avant l'événement.</p>
       </details>
     </div>
   </section>
@@ -2244,7 +2244,7 @@ function dateScreen(){
       <h2 class="q-title">Réserve ta soirée</h2>
       <div class="dt-card" aria-pressed="true">
         <span class="dt-cal"><small>Déc.</small><b>5</b></span>
-        <span class="dt-txt"><b>Samedi 5 décembre</b><span>Paris · En soirée</span><small>Lieu annoncé très bientôt</small></span>
+        <span class="dt-txt"><b>Samedi 5 décembre</b><span>Station F, Paris · En soirée</span></span>
         <span class="dt-ck">${ICON.check}</span>
       </div>
       <div class="dt-inc">
@@ -2265,7 +2265,7 @@ function payHref(){
   return (potes() ? tier().proches : tier().seul) + (q.length ? "?" + q.join("&") : "");
 }
 function ticketScreen(){
-  const VALUE = [["Un échange direct avec les intervenants AUDACE, à plus de 100\u00a0000\u00a0€ par mois", 500], ["Ton dîner de 6 composé pour toi, avec un coach AUDACE", 200], ["Le networking avec 200 entrepreneurs", 200], ["Ta soirée dans un lieu privé à Paris", 50], ["Pizza et gaufre glacée offertes", 20]];
+  const VALUE = [["Un échange direct avec les intervenants AUDACE, à plus de 100\u00a0000\u00a0€ par mois", 500], ["Ton dîner de 6 composé pour toi, avec un coach AUDACE", 200], ["Le networking avec 200 entrepreneurs", 200], ["Ta soirée à Station F, à Paris", 50], ["Pizza et gaufre glacée offertes", 20]];
   const total = VALUE.reduce((s, v) => s + v[1], 0);
   const eur = n => n.toLocaleString("fr-FR").replace(/\s/g, "\u00a0") + "\u00a0€";
   const body = `<div class="tl-ticket tk-lp">
@@ -2349,7 +2349,7 @@ ${S.answers.stage === "elite" ? `<details open><summary>C'est un networking pour
           <details><summary>Qui peut venir ?</summary><p>Tous ceux qui veulent entreprendre : étudiants, salariés, débutants ou déjà lancés. Pas besoin d'être élève AUDACE.</p></details>
           <details><summary>Je peux venir avec mes parents ?</summary><p>Oui, et on te le conseille. Chaque proche que tu ramènes paie 15 €.</p></details>
           <details><summary>Mes parents mangent aussi ?</summary><p>Oui, le dîner est compris pour eux aussi. Ils s'assoient à côté de toi, en plus des 6 entrepreneurs.</p></details>
-          <details><summary>Où et à quelle heure ?</summary><p>À Paris, le samedi 5 décembre en soirée. L'adresse est envoyée par e-mail à tous les participants avant l'événement.</p></details>
+          <details><summary>Où et à quelle heure ?</summary><p>À Station F (Paris 13e), le samedi 5 décembre en soirée. L'horaire et les infos d'accès sont envoyés par e-mail à tous les participants avant l'événement.</p></details>
           <details><summary>Je ne connais personne, je viens seul ?</summary><p>Oui, c'est fait pour ça. Tu dînes à 6 avec des entrepreneurs choisis selon tes réponses, donc tu n'es jamais seul.</p></details>
           <details><summary>Je n'ai pas encore de business, je peux venir ?</summary><p>Oui. Beaucoup viennent justement pour trouver l'idée, l'envie ou les bonnes personnes pour se lancer.</p></details>
           <details><summary>Qu'est-ce qui est compris dans le prix ?</summary><p>Le dîner (pizza et gaufre glacée), les interventions des entrepreneurs AUDACE et le networking. Tu n'as rien d'autre à payer sur place.</p></details>
