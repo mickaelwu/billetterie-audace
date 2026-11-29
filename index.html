@@ -1191,7 +1191,7 @@ html.m .wa-lp-row img { flex: 0 0 82%; scroll-snap-align: center; }
 <div class="wrap">
   <div class="top">
     <div class="brand">AUDACE</div>
-    <div class="pill">Samedi 5 décembre · Paris</div>
+    <div class="pill">Samedi 5 décembre · Station F</div>
   </div>
 
   <div class="ready">
@@ -1835,7 +1835,7 @@ function introScreen(){
     : (firstOpen > 0 ? `<button class="q-link" data-act="resume">Reprendre où j'en étais</button>` : "");
   return `<div class="q-app wide ${animate ? "in-prev" : ""}">
     <main class="q-intro anim">
-      <div class="top"><div class="brand">AUDACE</div><div class="pill">Samedi 5 décembre · Paris</div></div>
+      <div class="top"><div class="brand">AUDACE</div><div class="pill">Samedi 5 décembre · Station F</div></div>
       <div class="pola-stack" id="polaStack" aria-hidden="true"></div>
       <h1 class="q-hero">Entoure-toi des meilleurs et gagne.</h1>
       <p class="ticker"><span class="tk-line">Le 5 décembre, viens <button class="tk-pill" data-act="tick" aria-label="Voir une autre raison de venir"><span class="tk-word" id="tkWord">${esc(TICKER[0].w)}</span></button></span><span class="tk-line">avec <span class="tk-pill tk-av"><span class="avs">${AVATARS.map(n => `<img src="img/${n}.jpg" alt="">`).join("")}</span>200 entrepreneurs</span></span></p>
@@ -2080,7 +2080,7 @@ const DOUBTS = [
     ["Je ne connais personne là-bas.", "C'est fait pour ça : tu dînes à 6 entrepreneurs choisis pour toi, donc tu n'es jamais seul. Et tes proches paient 15 € : ramène-les."],
     ["Je ne suis pas assez avancé.", "Tu viens justement pour rencontrer des gens qui sont passés par là. Beaucoup d'élèves AUDACE ont commencé à 0. Ici, personne ne te juge sur ton chiffre."],
     ["Le prix, ça vaut le coup ?", "Dîner, interventions et networking compris, et 15 € pour chaque proche que tu ramènes. Une soirée entière avec des entrepreneurs qui visent haut."],
-    ["Je ne sais pas si je serai dispo.", "C'est un samedi soir, le 5 décembre, à Paris. Une seule soirée, et elle peut tout changer."]
+    ["Je ne sais pas si je serai dispo.", "C'est un samedi soir, le 5 décembre, à Station F. Une seule soirée, et elle peut tout changer."]
   ];
 const doubtsFor = () => isElite()
   ? DOUBTS.map(d => /pas assez avancé/.test(d[0]) ? ["Je vais tomber sur des débutants ?", "Non. On te place avec des entrepreneurs de ton niveau, et Mickaël et les intervenants à +100 k€/mois sont là toute la soirée."] : d)
@@ -2272,7 +2272,7 @@ function ticketScreen(){
       <h2 class="q-title">Ton billet</h2>
       <div class="dt-card tk-date">
         <span class="dt-cal"><small>Déc.</small><b>5</b></span>
-        <span class="dt-txt"><b>Samedi 5 décembre</b><span>Paris · En soirée</span></span>
+        <span class="dt-txt"><b>Samedi 5 décembre</b><span>Station F, Paris · En soirée</span></span>
       </div>
       <div class="tk-card">
         <span class="tk-badge">${prix() === 30 ? "-50 % pour tes proches" : "Tes proches à 15 €"}</span>
