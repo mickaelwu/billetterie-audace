@@ -43,11 +43,11 @@ ol li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:
 <main>
   <div class="check">✓</div>
   <h1>Ta place est réservée 🔥</h1>
-  <p class="sub">Tu vas recevoir ton reçu par e-mail.<br>On a hâte de te voir.</p>
+  <p class="sub">Tu vas recevoir ton reçu par e-mail.<br>Garde-le, les billets sont vérifiés à l'entrée.</p>
 
   <div class="card">
-    <div class="row"><div class="ico">🎟️</div><div><b id="ev-date">Samedi 5 décembre</b><span>Paris</span></div></div>
-    <div class="row"><div class="ico">📍</div><div id="ev-lieu"><b>Adresse</b><span>Envoyée par e-mail avant la soirée.</span></div></div>
+    <div class="row"><div class="ico">🎟️</div><div><b id="ev-date">Samedi 5 décembre</b><span id="ev-heure">De 18h30 à 23h</span></div></div>
+    <div class="row"><div class="ico">📍</div><div id="ev-lieu"><b>Station F, 5 Parvis Alan Turing, 75013 Paris</b><span><a href="https://maps.google.com/?q=Station+F+5+Parvis+Alan+Turing+75013+Paris" target="_blank" rel="noopener">Ouvrir dans Maps</a></span></div></div>
     <div class="row"><div class="ico">🍕</div><div><b>Le dîner</b><span id="ev-infos">Pizza et gaufre glacée à ta table.</span></div></div>
   </div>
 
@@ -80,6 +80,7 @@ ol li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:
 fetch("event.json?t=" + Date.now()).then(r => r.json()).then(ev => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   if (ev.date) document.getElementById("ev-date").textContent = ev.date;
+  if (ev.heure) document.getElementById("ev-heure").textContent = ev.heure;
   if (ev.infos) document.getElementById("ev-infos").textContent = ev.infos;
   if (ev.adresse) {
     const maps = ev.lien_maps || "https://maps.google.com/?q=" + encodeURIComponent(ev.adresse);
